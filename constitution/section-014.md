@@ -1,3 +1,5 @@
-# Section 14
-Derogations from s. 3 or s. 13 under emergency powers.
-14. Nothing contained in or done under the authority of a law enacted by Parliament shall be held to be inconsistent with or in contravention of section 3 or section 13 of this Constitution to the extent that the law authorises the taking during any period of public emergency of measures that are reasonably justifiable for dealing with the situation that exists in Dominica during that period.
+14. Nothing contained in or done under the authority of a law Derogatioos from
+enacted by Parliament shall be held to be inconsistent with or in :!::g:~~/nder
+contravention ofsection 3 orsection 13 ofthis Constitution to the extent powers.
+that the law authorises the taking during any period of public emergency of measures that are reasonably justifiable for dealing with the
+situation that exists in Dominica during that period.

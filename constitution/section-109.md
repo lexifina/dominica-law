@@ -1,4 +1,11 @@
-# Section 109
-Deputy Parliamentary Commissioner.
-109.—(1) There shall be a Deputy Parliamentary Commissioner and the provisions of section 108 of this Constitution shall apply in relation to the Commissioner and his office as they apply in relation to the Parliamentary Commissioner and his office.
-(2) The Deputy Parliamentary Commissioner shall assist the Parliamentary Commissioner in the performance of the functions of his office and whenever that office is vacant or the holder of the office is for any reason unable to perform those functions, the Deputy Parliamentary Commissioner shall perform those functions.
+109. (1) There shall be a Deputy Parliamentary Commissioner and DeputyParlia·
+the provisions ofsection 108 ofthis Constitution shall apply in relation ;;e::;;sioner.
+to the Commissioner and his office as they apply in relation to the [u.K. S.1. 1978
+Parliamentary Commissioner and his office. No. 1521].
+(2) The Deputy Parliamentary Commissioner shall assist the
+Parliamentary Commissionerin the performance ofthe functions ofhis
+office and whenever that office is vacant or the holder of the office is
+L.R.o.111991
+for any reason unable to perfonn those functions, the Deputy Parliamentary Commissioner shall perfonn those functions.
+Functions of
+Commissioner.

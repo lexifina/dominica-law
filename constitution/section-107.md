@@ -1,3 +1,6 @@
-# Section 107
-Interpretation.
-107. In this Chapter references to the contravention of any provision of, or the interpretation of, this Constitution shall be construed as including references to the contravention of any provision of, or the interpretation of, the Supreme Court Order.
+107. In this Chapter references to the contravention of any provision
+of, or the interpretation of, this Constitution shall be construed as
+including references to the contravention of any provision of, or the
+interpretation of, the Supreme Court Order.
+CHAPTER IX
+PARLIAMENTARY COMMISSIONER

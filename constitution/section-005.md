@@ -1,3 +1,0 @@
-# Section 5
-Protection from inhuman treatment.
-5. No person shall be subjected to torture or to inhuman or degrading punishment or other treatment.

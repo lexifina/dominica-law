@@ -1,6 +1,6 @@
-# Section 45
-Presiding.
-45. There shall preside at any sitting of the House—
-(a) the Speaker;
+45. There shall preside at any sitting of the House (a) the Speaker:
 (b) in the absence of the Speaker, the Deputy Speaker; or
-(c) in the absence of the Speaker and the Deputy Speaker, such member of the House (not being a member of the Cabinet or a Parliamentary Secretary) as the House may elect for that purpose.
+(c) in the absence ofthe Speaker and the Deputy Speaker, such
+member of the House (not being a member of the Cabinet
+or a Parliamentary Secretary) as the House may elect for
+that purpose.
