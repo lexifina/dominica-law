@@ -1,0 +1,106 @@
+@@ preamble.md
+Section 3
+SCHEDULE 2 TO THE ORDER
+TRANSITIONAL PROVISIONS
+Arrangement of paragraphs
+Paragraph
+1. Election of first President, etc
+2. Existing laws
+3. Parliament
+4. Ministers and Parliamentary Secretaries
+5. Office of Attorney-General
+6. Existing public officers
+7. Oaths
+8. Supreme Court Order
+9. Appeals Order
+10. Judicial Committee
+11. Protection from inhuman treatment
+12. Protection from deprivation of property
+13. Commonwealth citizen
+14. Interpretation
+@@ paragraph-01.md
+# Paragraph 1
+Election of first President, etc.
+1.—(1) A President shall be elected under section 19 of the Constitution as soon as is practicable after the commencement of this Constitution and in any case not later than ninety days from such commencement; and accordingly consultations for the purposes of subsection (1) of that section may take place at any time between the making of this Order and such commencement between the persons respectively holding office under the former Constitution as Premier and as Leader of the Opposition.
+(2) Until such time as a person has assumed office as President, having been elected as such in accordance with section 19 of the Constitution, the person who immediately before the commencement of the Constitution held office as Governor of Dominica (or, if there is no such person, the person who was then acting as Governor) shall discharge the functions of the office of President and the provisions of section 28 of the Constitution shall apply in relation to him as if he were the holder of the office of President.
+@@ paragraph-02.md
+# Paragraph 2
+Existing laws.
+2.—(1) The existing laws shall, as from the commencement of the Constitution, be construed with such modifications, adaptations, qualifications and exceptions as may be necessary to bring them into conformity with the Constitution and the Supreme Court Order.
+(2) Where any matter that falls to be prescribed or otherwise provided for under the Constitution by Parliament or by any other authority or person is prescribed or provided for by or under an existing law (including any amendment to any such law made under this section), that prescription or provision shall, as from the commencement of the Constitution, have effect (with such modifications, adaptations, qualifications and exceptions as may be necessary to bring it into conformity with the Constitution and the Supreme Court Order) as if it had been made under the Constitution by Parliament or, as the case may require, by the other authority or person.
+(3) The President may by order made at any time before 3 November 1979 make such alterations to any existing law as may appear to him to be necessary or expedient for bringing that law into conformity with the provisions of the Constitution and the Supreme Court Order or otherwise for giving effect or enabling effect to be given to those provisions.,
+(4) The provisions of this paragraph shall be without prejudice to any powers conferred by the Constitution or by any other law upon any person or authority to make provision for any matter, including the alteration of any existing law.
+(5) For the purposes of this paragraph, the expression “existing law” means any Act, Ordinance, law, rule, regulation, order or other instrument made in ‘pursuance of or continued in force by or under the former Constitution and having effect as part of the law of Dominica or of any part thereof immediately before the commencement of the Constitution.:
+@@ paragraph-03.md
+# Paragraph 3
+Parliament.
+3.—(1) Until other constituencies are established for Dominica by order in pursuance of section 57 of the Constitution and the order has come into effect there shall, for the purposes of the election of Representatives, be twenty-one constituencies having the same boundaries as the constituencies into which Dominica is divided immediately before the commencement of the Constitution for the purpose of the election of elected members of the House under the former Constitution and those constituencies shall be deemed to have been established under that section.
+(2) The persons who, immediately before the commencement of the Constitution, are elected members of the House under the former Constitution shall, as from the commencement of the Constitution, be deemed to have been elected as Representatives in pursuance of the provisions of section 33 of the Constitution in the respective constituencies corresponding to the constituencies by which they were returned to the House and shall hold their seats in the House in accordance with the provisions of the Constitution.
+(3) The persons who, immediately before the commencement of the Constitution, are nominated members of the House under the former Constitution shall vacate their seats in the House at the commencement of the Constitution but shall be eligible for appointment as Senators in pursuance of the provisions of section 34 of the Constitution.
+(4) The persons who, immediately before the commencement of the Constitution, are respectively the Speaker and Deputy Speaker of the House and the Leader of the Opposition shall be deemed as from the commencement of the Constitution to have been elected as Speaker and Deputy Speaker of the House or, as the case may be appointed as Leader of the Opposition in accordance with the provisions of the Constitution and shall hold office in accordance with those provisions.
+(5) Until Parliament otherwise provides, any person who holds or acts in any office the holding of which would, immediately before the commencement of the Constitution, have disqualified him for membership of the House under the former Constitution shall be disqualified to be elected as a Representative or appointed or elected as a Senator as though provisions in that behalf had been made in pursuance of section 32(5) of the Constitution.
+(6) The rules of procedure of the House under the former Constitution as in force immediately before the commencement of the Constitution shall, until it is otherwise provided by the House under section 52 of the Constitution, be the rules of procedure of the House but they shall be construed with such modifications, adaptations, qualifications and exceptions as may be necessary to bring them into conformity with the Constitution.
+(7) Subject to the provisions of section 54 of the Constitution, Parliament shall, unless sooner dissolved, stand dissolved on 28 April 1980 (that is to say, five years from the first sitting of the House after the last dissolution of Parliament under the former Constitution).
+(8) The report of the Constituency Boundaries Commission under section 49 of the former Constitution that was required to have been submitted to the Governor not later than 9 June 1978 may be so submitted at any time before 3 November 1978 and—
+(a) if the required report is so submitted before that date, the first report of the Commission under section 57 of the Constitution shall be submitted to the President not later than two years nor more than five years from the date on which the required report was submitted to the Governor; but
+(b) if the required report is not so submitted before that date, the first report of the Commission under section 57 of the Constitution shall be submitted to the President not later than 31 January 1979.
+(9) Any person who, by virtue of this paragraph, is deemed as from the commencement of the Constitution to have been elected or appointed as Speaker or any other member of the House of Assembly shall, before taking his seat in the House, take and subscribe the oath of allegiance in accordance with section 44 of the Constitution.
+@@ paragraph-04.md
+# Paragraph 4
+Ministers and Parliamentary Secretaries.
+4.—(1) The person who, immediately before the commencement of the Constitution, holds the office of Premier under the former Constitution shall as from the commencement of the Constitution, hold office as Prime Minister as if he had been appointed thereto under section 59 of the Constitution.
+(2) The persons who, immediately before the commencement of the Constitution, hold office as Ministers (other than the Premier) or as Parliamentary Secretaries under the former Constitution shall, as from the commencement of the Constitution hold the like offices as if they had been appointed thereto under section 59 or 67 of the Constitution.
+(3) Any person holding the office of Prime Minister or other Minister by virtue of the provisions of sub-paragraphs (1) and (2) of this paragraph who, immediately before the commencement of the Constitution, was charged under the former Constitution with responsibility for any matter or any department of government, shall, as from the commencement of the Constitution, be deemed to have been assigned responsibility for that matter or department under section 61 of the Constitution.
+@@ paragraph-05.md
+# Paragraph 5
+Office of Attorney-General.
+5. Until Parliament or, subject to the provisions of any law enacted by Parliament, the President, acting in accordance with the advice of the Prime Minister, otherwise decides, the office of Attorney-General shall be a public office.
+@@ paragraph-06.md
+# Paragraph 6
+Existing public officers.
+6. Subject to the provisions of the Constitution, every person who immediately before the commencement of the Constitution holds or is acting in a public office under the former Constitution shall, as from the commencement of the Constitution, continue to hold or act in that office or the corresponding office established by the Constitution as if he had been appointed thereto in accordance with the provisions of the Constitution: Provided that any person who under the former Constitution or any other law in force immediately before such commencement would have been required to vacate his office at the expiration of any period shall vacate his office at the expiration of that period.
+@@ paragraph-07.md
+# Paragraph 7
+Oaths.
+7. Until such time as the oath of allegiance, the oath of secrecy or. in relation to any office, the oath of office is prescribed by law, that oath may be taken in the form prescribed immediately before the commencement of the Constitution, with the substitution, in the case of the oath of allegiance, of a reference to Dominica for the reference to Her Majesty Queen Elizabeth the Second, Her Heirs and Successors.
+@@ paragraph-08.md
+# Paragraph 8
+Supreme Court Order.
+8. The West Indies Associated States Supreme Court Order 1967, in so far as it has effect as part of the law of Dominica, may be cited as the Supreme Court Order and for the purposes of the law of Dominica—
+(a) the Supreme Court established by that Order shall, unless Parliament otherwise provides, be styled the Eastern Caribbean Supreme Court; and ‘
+(b) references in that Order to the Premier of Dominica or to the Premier of any other independent state shall be construed as references to the Prime Minister of Dominica or, as the case may be, to the Prime Minister of that other state.
+@@ paragraph-09.md
+# Paragraph 9
+Appeals Order.
+9. The West Indies Associated States (Appeals to Privy Council) Order 1967 may, in its application to Dominica, be cited as the Dominica Appeals to Judicial Committee Order and shall, to the extent that it forms part of the law of Dominica, have effect as if —
+(a) the expression “appeal” meant an appeal under section 106 of the Constitution;
+(b) the expression “Courts Order” included any law in force in Dominica altering the Supreme Court Order;
+(c) section 3 were revoked; and
+(d) references to Her Majesty in Council were references to the Judicial Committee.
+@@ paragraph-10.md
+# Paragraph 10
+Judicial Committee.
+10.—(1) The Judicial Committee shall have jurisdiction—
+(a) to dispose of any petition to Her Majesty under section 99 of the former Constitution for special leave to appeal to Her Majesty in Council that was filed in the Office of the Judicial Committee before the commencement of the Constitution as if it were a petition for special leave to appeal to the Committee under section 106 of the Constitution; and
+(b) to continue and dispose of any pending appeal to Her Majesty in Council under section 99 of the former Constitution where final leave to appeal has been granted by the Court of Appeal or special leave to appeal has been granted by Her Majesty before the commencement of the Constitution as if it were an appeal to the Committee under section 106 of the Constitution and to make such judgment and order thereon as they consider appropriate.
+(2) Section 106 of the Constitution shall have effect as if subparagraph (1) of this paragraph formed part of that section.
+@@ paragraph-11.md
+# Paragraph 11
+Protection from inhuman treatment.
+11. Nothing contained in or done under the authority of any law shall be held to be inconsistent with or in contravention of section 5 of the Constitution to the extent that the law in question authorises the infliction of any description of punishment that was lawful in Dominica immediately before 1 March 1967 (being the date on which Dominica became an associated state).
+@@ paragraph-12.md
+# Paragraph 12
+Protection from deprivation of property.
+12. Nothing in section 6 of the Constitution shall affect the operation of any law in force immediately before 1 March 1967 or any law made on or after that date that alters a law in force immediately before that date and that does not—
+(a) add to the kinds of property that may be taken possession of or the rights over and interests in property that may be acquired;
+(b) make the conditions governing entitlement to compensation or the amount thereof less favourable to any person owning or having an interest in the property; or
+(c) deprive any person of such right as is mentioned in subsection (2) of that section.
+@@ paragraph-13.md
+# Paragraph 13
+Commonwealth citizen.
+13. Until such time as Parliament otherwise prescribes, the expression “Commonwealth citizen” shall have the meaning assigned to it by the British Nationality Act 1948 or any Act of the Parliament of the United Kingdom altering that Act.
+@@ paragraph-14.md
+# Paragraph 14
+Interpretation.
+14.—(1) In this Schedule— “the Constitution” means the Constitution set out in Schedule 1 of this Order; “the former Constitution” means the Constitution in force immediately before the commencement of this Order.
+(2) The provisions of section 121 of the Constitution shall apply for the purposes of interpreting this Schedule and otherwise in relation thereto as they apply for the purposes of interpreting and in relation to the Constitution.
