@@ -1,0 +1,273 @@
+@@ long-title.md
+CHAPTER 63.
+An Act for consolidating enactments relating to the Construction of Acts of Parliament and for further shortening the Language used in Acts of Parliament.
+[30th August 1889.]
+BE it enacted by the Queen’s most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:
+@@ section-001.md
+# Section 1
+## Re-enactment of existing Rules.
+Rules as to gender and number.
+1.—(1.) In this Act and in every Act passed after the year one thousand eight hundred and fifty, whether before or after the commencement of this Act, unless the contrary intention appears—
+(a.) words importing the masculine gender shall include females; and
+(b.) words in the singular shall include the plural, and words in the plural shall include the singular.
+(2.) The same rules shall be observed in the construction of every enactment relating to an offence punishable on indictment or on summary conviction, when the enactment is contained in an Act passed in or before the year one thousand eight hundred and fifty.
+@@ section-002.md
+# Section 2
+Application of penal Acts to bodies corporate.
+2.—(1.) In the construction of every enactment relating to an offence punishable on indictment or on summary conviction, whether contained in an Act passed before or after the commencement of this Act, the expression “person” shall, unless the contrary intention appears, include a body corporate.
+(2.) Where under any Act, whether passed before or after the commencement of this Act, any forfeiture or penalty is payable to a party aggrieved, it shall be payable to a body corporate in every case where that body is the party aggrieved.
+@@ section-003.md
+# Section 3
+Meanings of certain words in Acts since 1850.
+3. In every Act passed after the year one thousand eight hundred and fifty, whether before or after the commencement of this Act, the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them; namely,—
+The expression “month” shall mean calendar month:
+The expression “land” shall include messuages, tenements, and hereditaments, houses, and buildings of any tenure:
+The expressions “oath” and “affidavit” shall, in the case of persons for the time being allowed by law to affirm or declare instead of swearing, include affirmation and declaration, and the expression “swear” shall, in the like case, include affirm and declare.
+@@ section-004.md
+# Section 4
+Meaning of “county” in past Acts.
+4. In every Act passed after the year one thousand eight hundred and fifty and before the commencement of this Act the expression “county” shall, unless the contrary intention appears, be construed as including a county of a city and a county of a town.
+@@ section-005.md
+# Section 5
+Meaning of “parish.”
+5. In every Act passed after the year one thousand eight hundred and sixty-six, whether before or after the commencement of this Act, the expression “parish” shall, unless the contrary intention appears, mean, as respects England and Wales, a place for which a separate poor rate is or can be made, or for which a separate overseer is or can be appointed.
+@@ section-006.md
+# Section 6
+Meaning of “county court.”
+6. In this Act, and in every Act and Order of Council passed or made after the year one thousand eight hundred and forty-six, whether before or after the commencement of this Act, the expression “county court” shall, unless the contrary intention appears, mean as respects England and Wales a court under the County Courts Act, 1888.
+@@ section-007.md
+# Section 7
+Meaning of “sheriff clerk,” &c. in Scotch Acts.
+7. In every Act relating to Scotland, whether passed before or after the commencement of this Act, unless the contrary intention appears—
+The expression “sheriff clerk” shall include steward clerk;
+The expressions “shire,” “sheriffdom,” and “county” shall include any stewartry in Scotland.
+@@ section-008.md
+# Section 8
+Sections to be substantive enactments.
+8. Every section of an Act shall have effect as a substantive enactment without introductory words.
+@@ section-009.md
+# Section 9
+Acts to be public Acts.
+9. Every Act passed after the year one thousand eight hundred and fifty, whether before or after the commencement of this Act, shall be a public Act and shall be judicially noticed as such, unless the contrary is expressly provided by the Act.
+@@ section-010.md
+# Section 10
+Amendment or repeal of Acts in same session.
+10. Any Act may be altered, amended, or repealed in the same session of Parliament.
+@@ section-011.md
+# Section 11
+Effect of repeal in Acts passed since 1850.
+11.—(1.) Where an Act passed after the year one thousand eight hundred and fifty, whether before or after the commencement of this Act, repeals a repealing enactment, it shall not be construed as reviving any enactment previously repealed, unless words are added reviving that enactment
+(2.) Where an Act passed after the year one thousand eight hundred and fifty, whether before or after the commencement of this Act, repeals wholly or partially any former enactment and substitutes provisions for the enactment repealed, the repealed enactment shall remain in force until the substituted provisions come into operation.
+@@ section-012.md
+# Section 12
+## New General Rules of Construction.
+Official definitions in past and future Acts.
+12. In this Act, and in every other Act whether passed before or after the commencement of this Act, the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
+(1.) The expression “the Lord Chancellor” shall, except when used with reference to Ireland only, mean the Lord High Chancellor of Great Britain for the time being, and when used with reference to Ireland only, shall mean the Lord Chancellor of Ireland for the time being.
+(2.) The expression “the Treasury” shall mean the Lord High Treasurer for the time being or the Commissioners for the time being of Her Majesty's Treasury.
+(3.) The expression “Secretary of State” shall mean one of Her Majesty's Principal Secretaries of State for the time being.
+(4.) The expression “the Admiralty” shall mean the Lord High Admiral of the United Kingdom for the time being, or the Commissioners for the time being for executing the office of Lord High Admiral of the United Kingdom.
+(5.) The expression “the Privy Council” shall, except when used with reference to Ireland only, mean the Lords and others for the time being of Her Majesty’s Most Honourable Privy Council, and when used with reference to Ireland only, shall mean the Privy Council of Ireland for the time being.
+(6.) The expression “the Education Department” shall mean the Lords of the Committee for the time being of the Privy Council appointed for Education.
+(7.) The expression “the Scotch Education Department” shall mean the Lords of the Committee for the time being of the Privy Council appointed for Education in Scotland.
+(8.) The expression “the Board of Trade” shall mean the Lords of the Committee for the time being of the Privy Council appointed for the consideration of matters relating to trade and foreign plantations.
+(9.) The expression “Lord Lieutenant,” when used with reference to Ireland, shall mean the Lord Lieutenant of Ireland or other Chief Governors.or Governor of Ireland for the time being.
+(10.) The expression “Chief Secretary,” when used with reference to Ireland, shall mean the Chief Secretary to the Lord Lieutenant for the time being.
+(11.) The expression “Postmaster General” shall mean Her Majesty’s Postmaster General for the time being.
+(12.) The expression “Commissioners of Woods” or “Commissioners of Woods and Forests” shall mean the Commissioners of Her Majesty’s Woods, Forests, and Land Revenues for the time being.
+(13.) The expression “Commissioners of Works” shall mean the Commissioners of Her Majesty’s Works and Public Buildings for the time being.
+(14.) The expression “Charity Commissioners” shall mean the Charity Commissioners for England and Wales for the time being.
+(15.) The expression “Ecclesiastical Commissioners” shall mean the Ecclesiastical Commissioners for England for the time being.
+(16.) The expression “Queen Anne’s Bounty” shall mean the Governors of the Bounty of Queen Anne for the augmentation of the maintenance of the poor clergy.
+(17.) The expression “National Debt Commissioners” shall mean the Commissioners for the time being for the Reduction of the National Debt.
+(18.) The expression “the Bank of England” shall mean, as circumstances require, the Governor and Company of the Bank of England or the bank of the Governor and Company of the Bank of England.
+(19.) The expression “the Bank of Ireland” shall mean, as circumstances require, the Governor and Company of the Bank of Ireland, or the bank of the Governor and Company of the Bank of Ireland.
+(20.) The expression “consular officer” shall include consulgeneral, consul, vice-consul, consular agent, and any person for the time authorised to discharge the duties of consul-general, consul, or vice-consul.
+@@ section-013.md
+# Section 13
+Judicial definitions in past and future Acts.
+13. In this Act and in every other Act whether passed before or after the commencement of this Act, the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
+(1.) The expression “Supreme Court,” when used with reference to England or Ireland, shall mean the Supreme Court of Judicature in England or Ireland, as the case may be, or either branch thereof.
+(2.) The expression “Court of Appeal,” when used with reference to England or Ireland, shall mean Her Majesty’s Court of Appeal in England or Ireland, as the case may be.
+(3.) The expression “High Court,’ when used with reference to England or Ireland, shall mean Her Majesty's High Court of Justice in England or Ireland, as the case may be.
+(4.) The expression “court of assize” shall, as respects England, Wales, and Ireland, mean a court of assize, a court of oyer and terminer, and a court of gaol delivery, or any of them, and shall, as respects England and Wales, include the Central Criminal Court.
+(5.) The expression “assizes,” as respects England, Wales, and Ireland, shall mean the courts of assize usually held in every year, and: shall include the sessions of the Central Criminal Court, but shall not include any court of assize held by virtue of any special commission, or, as respects Ireland, any court held by virtue of the powers conferred by section sixty- three of the Supreme Court of Judicature Act (Ireland), 1877.
+(6.) The expression “the Summary Jurisdiction Act, 1848,” shall mean the Act of the session of the eleventh and twelfth years of the reign of Her present Majesty, chapter forty- three, intituled “An Act to facilitate the performance of the “duties of justices of the peace out of sessions within “England and Wales with respect to summary convictions “and orders.”
+(7.) The expression “the Summary Jurisdiction (England) Acts” and the expression “the Summary Jurisdiction (English) Acts” shall respectively mean the Summary Jurisdiction Act, 1848, and the Summary Jurisdiction Act, 1879, and any Act, past or future, amending those Acts or either of them.:
+(8.) The expression “the Summary Jurisdiction (Scotland) Acts” shall mean the Summary Jurisdiction (Scotland) Acts, 1864 and 1881, and any Act, past or future, amending those Acts or either of them.
+(9.) The expression “the Summary Jurisdiction (Ireland) Acts” shall mean, as respects the Dublin Metropolitan Police District, the Acts regulating the powers and duties of justices of the peace or of the police of that district, and as respects any other part of Ireland, the Petty Sessions (Ireland) Act, 1851, and any Act, past or future, amending the same.
+(10.) The expression “the Summary Jurisdiction Acts” when used in relation to England or Wales shall mean the Summary Jurisdiction (England) Acts, and when used in relation to Scotland the Summary Jurisdiction (Scotland) Acts, and when used in relation to Ireland the Summary Jurisdiction (Ireland) Acts.
+(11.) The expression “court of summary jurisdiction” shall mean any justice or justices of the peace, or other magistrate, by whatever name called, to whom jurisdiction is given by, or who is authorised to act under, the Summary Jurisdiction Acts, whether in England, Wales, or Ireland, and whether acting under the Summary Jurisdiction Acts or any of them, or under any other Act, or by virtue of his commission, or under the common law.
+(12.) The expression “petty sessional court” shall, as respects England or Wales, mean a court of summary jurisdiction consisting of two or more justices when sitting in a petty sessional court-house, and shall include the Lord Mayor of the city of London, and any alderman of that city, and any metropolitan or borough police magistrate or other stipendiary magistrate when sitting in a court-house or place at which he is authorised by law to do alone any act authorised to be done by more than one justice of the peace.
+(13.) The expression “petty sessional court-house” shall, as respects England or Wales, mean a court-house or other place at which justices are accustomed to assemble for holding special or petty sessions, or which is for the time being appointed as a substitute for such a court-house or place, and where the justices are accustomed to assemble for either special or petty sessions at more than one court-house or place in a petty sessional division, shall mean any such court-house or place. The expression shall also include any court-house or place at which the Lord Mayor of the city of London or any alderman of ‘that city, or any metropolitan or borough police magistrate or other stipendiary magistrate is authorised by law to do alone any act authorised to be done by more than one justice of the peace.
+(14.) The expression “court of quarter sessions” shall mean the justices of any county, riding, parts, division, or liberty of a county, or of any county of a city, or county of a town, in general or quarter sessions assembled, and shall include the court of the recorder of a municipal borough having a separate court of quarter sessions.
+@@ section-014.md
+# Section 14
+Meaning of “rules of court.”
+14. In every Act passed after the commencement of this Act, unless the contrary intention appears, the expression “rules of court” when used in relation to any court shall mean rules made by the authority having for the time being power to make rules or orders regulating the practice and procedure of such court, and as regards Scotland shall include acts of adjournal and acts of sederunt. The power of the said authority to make rules of court as above defined shall include a power to make rules of court for the purpose of any Act passed after the commencement of this Act, and directing or authorising anything to be done by rules of court.
+@@ section-015.md
+# Section 15
+Meaning of borough.
+15. In this Act and in every Act passed after the commencement of this Act the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
+(1.) The expression “municipal borough” shall mean, as respects England and Wales, any place for the time being subject to the Municipal Corporations Act, 1882, and any reference to the mayor, aldermen, and burgesses of a borough shall include a reference to the mayor, aldermen, and citizens of a city, and any reference to the powers, duties, liabilities or property of the council of a borough shall be construed as a reference to the powers, duties, liabilities, or property of the mayor, aldermen, and burgesses of the borough acting by the council. 1889, Interpretation Act, 1889. Cu. 63.
+(2.) The expression “municipal borough” shall mean, as respects Ireland, any place for the time being subject to the Act of the session of the third and fourth years of the reign of Her present Majesty, chapter one hundred and eight, intituled “An Act for “the regulation of municipal corporations in Ireland.”
+(3.) The expression “parliamentary borough” shall mean any borough, burgh, place or combination of places returning a member or members to serve in Parliament, and not being either a county or division of a county, or a university, or a combination of universities.
+(4.) The expression “borough” when used in relation to local government shall mean a municipal borough as above defined, and when used in relation to parliamentary elections or the registration of parliamentary electors shall mean a parliamentary borough as above defined.
+@@ section-016.md
+# Section 16
+Meaning of guardians and union.
+16. In this Act and in every Act passed after the commencement of this Act the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
+(1.) The expression “board of guardians” shall, as respects England and Wales, mean a board of guardians elected under the Poor Law Amendment Act, 1834, and the Acts amending the same, and shall include a board of guardians or other body of persons performing under any local Act the like functions to a board of guardians under the Poor Law Amendment Act, 1834.
+(2.) The expression “poor law union” shall, as respects England and Wales, mean any parish or union of parishes for which there is a separate board of guardians.
+(3.) The expression “board of guardians” shall, as respects treland, mean a board of guardians elected under the Act of the Session of the first and second years of the reign of Her present Majesty, chapter fifty-six, intituled “An Act for the “more effectual relief of the destitute poor in Ireland,” and the Acts amending the same, and shall include any body of persons appointed by the Local Government Board for Ireland to carry into execution the provisions of those Acts.
+(4.) The expression “poor law union” shall, as respects Ireland, mean any townland or place or union, or townlands or places, for which there is a separate board of guardians.
+@@ section-017.md
+# Section 17
+Definitions relating to elections.
+17. In every Act passed after the commencement of this Act the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
+(1.) The expression “parliamentary election” shall mean the election of a member or members to serve in Parliament for a county or division of a county, or parliamentary borough or division of a parliamentary borough, or for a university or combination of universities.
+(2.) The expression “parliamentary register of electors” shall mean a register of persons entitled to vote at any parliamentary election.
+(3.) The expression “local government register of electors” shall mean as respects an administrative county in England or Wales other than a county borough, the county register, and as respects a county borough or other municipal borough, the burgess roll.
+@@ section-018.md
+# Section 18
+Geographical and colonial definitions in future Acts.
+18. In this Act, and in every Act passed after the commencement of this Act, the following expressions shall, unless the contrary intention appears, have the meanings hereby respectively assigned to them, namely:—
+(1.) The expression “British Islands” shall mean the United Kingdom, the Channel Islands, and the Isle of Man.
+(2.) The expression “British possession” shall mean any part of Her Majesty’s dominions exclusive of the United Kingdom, and where parts of such dominions are under both a central and a local legislature, all parts under the central legislature shall, for the purposes of this definition, be deemed to be one British possession.
+(3.) The expression “colony” shall mean any part of Her Majesty’s dominions exclusive of the British Islands, and of British India, and where parts of such dominions are under both a central and a local legislature, all parts under the central legislature shall, for the purposes of this definition, be deemed to be one colony.
+(4.) The expression “British India” shall mean all territories and places within Her Majesty’s dominions which are for the time being governed by Her Majesty through the GovernorGeneral of India or through any governor or other officer subordinate to the Governor-General of India.
+(5.) The expression “India” shall mean British India together with any territories of any native prince or chief under the suzerainty of Her Majesty exercised through the GovernorGeneral of India, or through any governor or other officer subordinate to the Governor-General of India.
+(6.) The expression “Governor” shall, as respects Canada and India, mean the Governor-General, and include any person who for the time being has the powers of the GovernorGeneral, and as respects any other British possession, shall include the officer for the time being administering the government of that possession.
+(7.) The expression “colonial legislature” and the expression “legislature,” when used with reference to a British possession, shall respectively mean the authority, other than the Imperial Parliament or Her Majesty the Queen in Council, competent to make laws for a British possession.
+@@ section-019.md
+# Section 19
+Meaning of “person” in future Acts.
+19. In this Act and in every Act passed after the commencement of this Act the expression “person” shall, unless the contrary intention appears, include any body of persons corporate or unincorporate.
+@@ section-020.md
+# Section 20
+Meaning of “writing” in past and future Acts.
+20. In this Act and in every other Act whether passed before or after the commencement of this Act expressions referring to writing shall, unless the contrary intention appears, be construed as including references to printing, lithography, photography, and other modes of representing or reproducing words in a visible form.
+@@ section-021.md
+# Section 21
+Meaning of “statutory declaration” in past and future Acts.
+21. In this Act, and in every other Act, whether passed before or after the commencement of this Act, the expression “statutory declaration” shall, unless the contrary intention appears, mean a declaration made by virtue of the Statutory Declarations Act, 1835.
+@@ section-022.md
+# Section 22
+Meaning of “financial year” in future Acts.
+22. In this Act and in every Act passed after the commencement of this Act the expression “financial year” shall, unless the contrary intention appears, mean as respects any matters relating to the Consolidated Fund or moneys provided by Parliament, or to the Exchequer, or to Imperial taxes or finance, the twelve months ending the thirty-first day of March.
+@@ section-023.md
+# Section 23
+Definition of Lands Clauses Acts.
+23. In any Act passed after the commencement of this Act, unless the contrary intention appears,—
+The expression “Lands Clauses Acts” shall mean—
+(a) as respects England and Wales, the Lands Clauses Consolidation Act, 1845, the Lands Clauses Consolidation Acts Amendment Act, 1860, the Lands Clauses Consolidation Act, 1869, and the Lands Clauses (Umpire) Act, 1883, and any Acts for the time being in force amending the same; and
+(b) as respects Scotland, the Lands Clauses Consolidation (Scotland) Act, 1845, and the Lands Clauses Consolidation Acts Amendment Act, 1860, and any Acts for the time being in force amending the same; and
+(c) as respects Ireland, the Lands Clauses Consolidation Act, 1845, the Lands Clauses Consolidation Acts Amendment Act, 1860, the Railways Act (Ireland), 1851, the Railways Act (Ireland), 1860, the Railways Act (Ireland), 1864, and the Railways Traverse Act, and any Acts for the time being in force amending the same.
+@@ section-024.md
+# Section 24
+Meaning of Irish Valuation Acts.
+24. In any Act passed before or after the commencement of this Act the expression “Irish Valuation Acts” shall mean the Acts relating to the valuation of rateable property in Ireland.
+@@ section-025.md
+# Section 25
+Meaning of “ordnance map.”
+25. In this Act and in every other Act, whether passed before or after the commencement of this Act, the expression “ordnance map” shall, unless the contrary intention appears, mean a map made under the powers conferred by the Survey (Great Britain) Acts, 1841 to 1870, or by the Survey (Ireland) Acts, 1825 to 1870, and the Acts amending the same respectively.
+@@ section-026.md
+# Section 26
+Meaning of service by post.
+26. Where an Act passed after the commencement of this Act authorises or requires any document to be served by post, whether the expression “servo,” or the expression “give” or “send,” or any other expression is used, then, unless the contrary intention appears, the service shall be deemed to be effected by properly addressing, prepaying, and posting a letter containing the document, and unless the contrary is proved to have been effected at the time at which the letter would be delivered in the ordinary course of post.
+@@ section-027.md
+# Section 27
+Meaning of “committed for trial.”
+27. In every Act passed after the commencement of this Act, the expression “committed for trial” used in relation to any person shall, unless the contrary intention appears, mean, as respects England and Wales, committed to prison with the view of being tried before a judge and jury, whether the person is committed in pursuance of section twenty-two or of section twenty-five of the Indictable Offences Act, 1848, or is committed by a court, judge, coroner, or other authority having power to commit a person to any prison with a view to his trial, and shall include a person who is admitted to bail upon a recognizance to appear and take his trial before a judge and jury.
+@@ section-028.md
+# Section 28
+Meanings of “sheriff,” “felony,” and “misdemeanour” in future Scotch Acts.
+28. In this Act and in every Act passed after the commencement of this Act, unless the contrary intention appears—
+The expression “sheriff” shall, as respects Scotland, include a sheriff substitute:
+The expression “felony” shall, as respects Scotland, mean a high criine and offence:
+The expression “misdemeanour” shall, as respects Scotland, mean an offence.
+@@ section-029.md
+# Section 29
+Meaning of “county court” in future Irish Acts.
+29. In every Act passed after the commencement of this Act, unless the contrary intention appears, the expression “county court” shall, as respects Ireland, mean a civil bill court within the meaning of the County Officers and Courts (Ireland) Act, 1877.
+@@ section-030.md
+# Section 30
+References to the Crown.
+30. In this Act and in every other Act, whether passed before or after the commencement of this Act, references to the Sovereign reigning at the time of the passing of the Act or to the Orown shall, unless the contrary intention appears, be construed as references to the Sovereign for the time being, and this Act shall be binding on the Crown.
+@@ section-031.md
+# Section 31
+Construction of statutory rules, &c.
+31. Where any Act, whether passed before or after the commencement of this Act, confers power to make, grant, or issue any instrument, that is to say, any Order in Council, order, warrant, scheme, letters patent, rules, regulations, or byelaws, expressions used in the instrument, if it is made after the commencement of this Act, shall, unless the contrary intention appears, have the same respective meanings as in the Act conferring the power.
+@@ section-032.md
+# Section 32
+Construction of provisions as to exercise of powers and duties.
+32.—(1.) Where an Act passed after the commencement of this Act confers a power or imposes a duty, then, unless the contrary intention appears, the power may be exercised and the duty shall be performed from time to time as occasion requires.
+(2.) Where an Act passed after the commencement of this Act confers a power or imposes a duty on the holder of an office, as such, then, unless the contrary intention appears, the power may be exercised and the duty shall be performed by the holder for the time being of the office.
+(3.) Where an Act passed after the commencement of this Act confers a power to make any rules, regulations, or byelaws, the power shall, unless the contrary intention appears, be construed as including a power, exerciseable in the like manner and subject to the like consent and conditions, if any, to rescind, revoke, amend, or vary the rules, regulations, or byelaws.
+@@ section-033.md
+# Section 33
+Provisions as to offences under two or more laws.
+33. Where an act or omission constitutes an offence under two or more Acts, or both under an Act and at common law, whether any such Act was passed before ar after the commencement of this Act, the offender shall, unless the contrary intention appears, be liable to be prosecuted and punished under either or any of those Acts or at common law, but shall not be liable to be punished twice for the same offence.
+@@ section-034.md
+# Section 34
+Measurement of distances.
+34. In the measurement of any distance for the purposes of any Act passed after the commencement of this Act, that distance shall, unless the contrary intention appears, be measured in a straight line on a horizontal plane.
+@@ section-035.md
+# Section 35
+Citation of Acts.
+35.—(1.) In any Act, instrument, or document, an Act may be cited by reference to the short title, if any, of the Act, either with or without a reference to the chapter, or by reference to the regnal year in which the Act was passed, and where there are more statutes or sessions than one in the same regnal year, by reference to the statute or the session, as the case may require, and where there are more chapters than one, by reference to the chapter, and any enactment may be cited by reference to the section or sub-section of the Act in which the enactment is contained.
+(2.) Where any Act passed after the commencement of this Act contains such reference as aforesaid, the reference shall, unless a contrary intention appears, be read as referring, in the case of statutes included in any revised edition of thestatutes purporting to be printed by authority, to that edition, and in the case of statutes not so included, and passed before the reign of King George the First, to the edition prepared under the direction of the Record Commission; and in other cases to the copies of the statutes purporting to be printed by the Queen’s Printer, or under the superintendence or authority of Her Majesty's Stationery Office.
+(3.) In any Act passed after the commencement of this Act a description or citation of a portion of another Act shall, unless the contrary intention appears, be construed as including the word, section, or other part mentioned or referred to as forming the beginning and as forming the end of the portion comprised in the description or citation.
+@@ section-036.md
+# Section 36
+“Commencement.”
+36.—(1.) In this Act, and in every Act passed either before or after the commencement of this Act, the expression “commencement,” when used with reference to an Act, shall mean the time at which the Act comes into operation.
+(2.) Where an Act passed after the commencement of this Act, or any Order in Council, order, warrant, scheme, letters patent, rules, regulations, or byelaws made, granted, or issued, under a power conferred by any such Act, is expressed to come into operation on @ particular day, the same shall be construed as coming into operation immediately on the expiration of the previous day.
+@@ section-037.md
+# Section 37
+Exercise of statutory powers between passing and commencement of Act.
+37. Where an Act passed after the commencement of this Act is not to come into operation immediately on the passing thereof, and confers power to make any appointment, to make, grant, or issue any instrument, that is to say, any Order in Council, order, warrant, scheme, letters patent, rules, regulations, or byelaws, to give notices, to prescribe forms, or to do any other thing for the purposes of the Act, that power may, unless the contrary intention appears, be exercised at any time after the passing of the Act, so far as may be necessary or expedient for the purpose of bringing the Act into operation at the date of the commencement thereof, subject to this restriction, that any instrument made under the power shall not, unless the contrary intention appears in the Act, or the contrary is necessary for bringing the Act into operation, come into operation until the Act comes into operation.
+@@ section-038.md
+# Section 38
+Effect of repeal in future Acts.
+38.—(1.) Where this Act or any Act passed after the commencement of this Act repeals and re-enacts, with or without modification, any provisions of a former Act, referencés in any other Act to the provisions so repealed, shall, unless tho contrary intention appears, be construed as references to the provisions so re-enacted.
+(2.) Where this Act or any Act passed after the commencement of this Act repeals any other enactment, then, unless the contrary intention appears, the repeal shall not—
+(a.) revive anything not in force or existing at the time at which the repeal takes effect; or,
+(b.) affect the previous operation of any enactment so repealed or anything duly done or suffered under any enactment so repealed; or
+(c.) affect any right, privilege, obligation, or liability acquired, accrued, or incurred under any enactment so repealed; or
+(d.) affect any penalty, forfeiture, or punishment incurred in respect of any offence committed against any enactment so repealed; or
+(e.) affect any investigation, legal proceeding, or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture, or punishment as aforesaid; and any such investigation, legal proceeding, or remedy may be instituted, continued, or enforced, and any such penalty, forfeiture, or punishment may be imposed, as if the repealing Act had not been passed, .
+@@ section-039.md
+# Section 39
+## Supplemental.
+Definition of “Act” in this Act.
+39. In this Act the expression “Act” shall include a local and personal Act and a private Act.
+@@ section-040.md
+# Section 40
+Saving for past Acts.
+40. The provisions of this Act respecting the construction of Acts passed after the commencement of this Act shall not affect the construction of any Act passed before the commencement of this Act, although it is continued or amended by an Act passed after such commencement.
+@@ section-041.md
+# Section 41
+Repeal.
+41. The Acts described in the Schedule to this Act are hereby repealed to the extent appearing in the third column of the Schedule.
+@@ section-042.md
+# Section 42
+Commencement of Act.
+42. This Act shall come into operation on the first day of, January one thousand eight hundred and ninety.
+@@ section-043.md
+# Section 43
+Short title.
+43. This Act may be cited as the Interpretation Act, 1889,
+@@ schedule.md
+# Schedule
+Section 41.
+ENACTMENTS REPEALED.
+Session and Chapter. | Title or Short Title. | Extent of Repeal.
+7 & 8 Geo. 4. c. 28. | An Act for further improving the administration of justice in criminal cases in England. | Section fourteen.
+9 Geo. 4. c. 54. | An Act for improving the administration of justice in criminal cases in Ireland. | Section thirty-five.
+7 Will. 4. & 1 Vict. c. 39. | An Act to interpret the word “sheriff,” “sheriff clerk,” “shire,” “sheriffdom,” and “county,” occurring in Acts of Parliament relating to Scotland. | The whole Act.
+13 & 14 Vict. c. 21. | An Act for shortening the language used in Acts of Parliament. | The whole Act.
+29 & 30 Vict. c. 113. | The Poor Law Amendment Act of 1866. | Section eighteen, from the beginning to “can be appointed, and.”
+42 & 43 Vict. c. 49. | The Summary Jurisdiction Act, 1879. | In section twenty the subsections numbered (3) and (6). Section fifty.
+47 & 48 Vict. c. 43. | The Summary Jurisdiction Act, 1884. | Section seven.
+51 & 52 Vict. c. 43. | The County Courts Act, 1888 | Section one hundred and eighty-seven, from the beginning to “is meant, and.”
