@@ -5,6 +5,6 @@ court shall refer the question to the High Court.
 (2) Where any question is referred to the High Court in pursuance of this section, the High Court shall give its decision upon the
 question and the court in which the question arose shall dispose of the
 case in accordance with that decision or, if the decision is the subject of
-an appeal to the Court of Appeal or the Judicial Committee, in
+an appeal to the Court of Appeal or the Caribbean Court of Justice, in
 accordance with the decision ofthe Court ofAppeal or, as the case may
-be, the Judicial Committee.
+be, the Caribbean Court of Justice.
