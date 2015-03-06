@@ -1,4 +1,19 @@
 121. (I) In this Constitution, unless the context otherwise requires
+“Agreement Establishing the Caribbean Court of Justice”
+means the Agreement Establishing the Caribbean
+Court of Justice, signed at Port of Spain, Trinidad
+on the 15th day of February, 2003, as amended by
+the Protocol to the Agreement Establishing the
+Caribbean Court of Justice Relating to the Judicial
+Personality and Legal Capacity of the Court
+Signed at Montego Bay, Jamaica on the 4th day
+of July, 2003, and any further amendments, and
+includes any amendments thereto which may
+hereafter have force in relation to and become
+part of the law of Dominica;
+“Caribbean Court of Justice” means the Caribbean Court
+of Justice established under the Agreement
+Establishing the Caribbean Court of Justice;
 "Commonwealth citizen" has such meaning as Parliament may by law
 prescribe;
 "Dominica" means the Commonwealth of Dominica;
