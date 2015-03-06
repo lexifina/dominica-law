@@ -31,8 +31,8 @@ frivolous or vexatious.
 decision upon the question and the court in which the question arose
 shall dispose of the case in accordance with that decision or, if that
 decision is the subject of an appeal to the Court of Appeal or to the
-Judicial Committee, in accordance with the decision of the Court of
-Appeal or, as the case may be, of the Judicial Committee.
+Caribbean Court of Justice, in accordance with the decision of the Court of
+Appeal or, as the case may be, of the Caribbean Court of Justice.
 (5) The High Court shall have such powers in addition to those
 conferred by this section as may be conferred upon it by Parliament for
 the purpose of enabling it more effectively to exercise the jurisdiction

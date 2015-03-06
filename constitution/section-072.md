@@ -23,7 +23,7 @@ withdrawal of those proceedings by or at the instance of that person or
 authority and with the leave of the court.
 (5) For the purposes of this section, any appeal from a judgment in criminal proceedings before any court or any case stated or
 question of law reserved for the purpose of any such proceedings, to
-any other court (including the Judicial Committee) shall be deemed to
+any other court (including the Caribbean Court of Justice) shall be deemed to
 be part of those proceedings:
 Provided that the power conferred on the Director of Public
 Prosecutions by subsection (2)(c) of this section shall not be exercised

@@ -4,7 +4,7 @@ comply with that requirement, and cognate expressions shall
 be construed accordingly;
 "coun" means any coun of law having jurisdiction in Dominica other
 than a coun established by a disciplinary law, and includes the
-Judicial Committee and in sections 2 and 4 of this Constitution
+Caribbean Court of Justice and in sections 2 and 4 of this Constitution
 a coun established by a disciplinary law;
 "disciplinary law" means a law regulating the discipline of any
 disciplined force;

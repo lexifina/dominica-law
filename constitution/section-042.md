@@ -27,10 +27,11 @@ in that behalfby Parliament, by a majority of the votes
 cast on that referendum.
 (4) The provisions of paragraph (b) of subsection (3) of this
 section shall not apply in relation to any bill to alter
-(a) section 106 of this Constitution in order to give effect
-to lmy agreement between Dominica and the United
-Kingdom concerning appeals from any court having
-jurisdiction in Dominica to the Judicial Committee;
+(a) section 106 of the Constitution in order to give
+effect to any international agreement to which
+Dominica is a party concerning appeals from any
+Court having jurisdiction in Dominica to the
+Caribbean Court of Justice;
 (b) any of the provisions of the Supreme Court Order in
 order to give effect to any international agreement to
 which Dominica is a party relating to the Supreme
