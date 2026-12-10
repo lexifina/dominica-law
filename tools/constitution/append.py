@@ -1,5 +1,9 @@
 """Recreate the amendment of constitution/ (the Constitution of the Commonwealth of Dominica) by Act 4 of 2014.
 
+The original 1978 text, committed before the Revised Laws and Act 4 of 2014 texts are restored on top of it, is
+recreated by tools/constitution/scans.py (entries 1978-constitution, 1991-constitution-revised-laws and
+2015-constitution-act-4-of-2014).
+
 Run from the repository root, with standard-library Python only:
 
     python tools/constitution/append.py                # write the amended files into constitution/

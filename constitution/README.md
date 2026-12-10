@@ -16,6 +16,7 @@ the base text's machine reading set each inside the file before it.
 
 | In force | Commit author | Text |
 |---|---|---|
+| 1978-11-03 | Commonwealth of Dominica Constitution Order 1978 | the original text (S.I. 1978 No. 1027, Schedule 1) with the corrections of S.I. 1978 No. 1521, Schedule Part I; read from the official scan and checked against it (see below) |
 | 1991-01-01 (placeholder) | Revised Laws of Dominica 1990 | as amended to 1984 (S.I. 1978 No. 1521 (U.K.), Acts 9 of 1983, 21 and 22 of 1984); WIPO Lex's machine reading of the Revised Laws page scans, not checked against the page |
 | 2015-03-06 | Act 4 of 2014 | the Caribbean Court of Justice replaces the Judicial Committee: ss. 16(4), 17(1), 72(5), 104(2) amended, s. 42(4)(a) and s. 106 replaced, s. 106A and two s. 121(1) definitions inserted |
 
@@ -34,6 +35,18 @@ the base text's machine reading set each inside the file before it.
   Annual Report 2014-2015, https://ccj.org/wp-content/uploads/2021/03/2014-2015.pdf).
 - Base: commit f16b904, from https://www.wipo.int/wipolex/en/text/492279; the official copy is the page scan
   https://dominica.gov.dm/laws/chapters/chap1-01-sch1.pdf.
+
+## 1978 text (retrieved 2026-12-10)
+
+- Order: https://www.legislation.gov.uk/uksi/1978/1027/pdfs/uksi_19781027_en.pdf (sha256
+  `5622b5b821e6750d94b322e9210f344f3c0fb0040820edc01d14f1c92cf725fb`), pages 2919 to 2992; corrections:
+  https://www.legislation.gov.uk/uksi/1978/1521/pdfs/uksi_19781521_en.pdf (sha256
+  `4fdfced79890ac6932d2c78f8c92cf497032a76c9eb12d573461f940a1d6ca62`), in operation 3 November 1978. Neither PDF has a
+  text layer: the text was read twice by OCR and every line where the readings differ checked against the page.
+  Transcription `tools/constitution/scans/1978-constitution.txt`; the corrections are the `edits` of
+  `1978-constitution` in `tools/constitution/scans.py`, which also restores the 1991 and 2015 texts on top of it
+  (`python tools/constitution/scans.py 1978-constitution --check`). That version has no arrangement of sections
+  and no footnotes, and gives sections 5, 50, 58, 63 and 97 their own files.
 
 Schedule 2 to the Constitution Order 1978 (transitional provisions): `order-schedule-02/` (see its README.md).
 
