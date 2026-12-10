@@ -37,4 +37,8 @@ the base text's machine reading set each inside the file before it.
 
 Schedule 2 to the Constitution Order 1978 (transitional provisions): `order-schedule-02/` (see its README.md).
 
+`notes.json`: the official notes of the Revised Laws text (title page, page-2 notes, the section 88 footnote and the
+amendment notes under 26 marginal notes), read from the page scan https://dominica.gov.dm/laws/chapters/chap1-01-sch1.pdf
+(sha256 `8f2bab99026f1d47c939d9aa4b2d3215fcb048ffbba05edd6ab02785b1bd8d60`) and checked against it; `tools/constitution/notes.py`.
+
 Rebuild: `python tools/constitution/append.py --check` (see its docstring).
