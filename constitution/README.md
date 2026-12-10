@@ -1,0 +1,38 @@
+# The Constitution of the Commonwealth of Dominica
+
+The Constitution of the Commonwealth of Dominica, Schedule 1 to the Commonwealth of Dominica Constitution Order 1978
+(S.I. 1978 No. 1027 (U.K.)), Chap. 1:01 of the Revised Laws of Dominica 1990; in force from 3 November 1978. English.
+
+Version: as amended to the Constitution of Dominica (Amendment) Act 2014 (Act 4 of 2014), in force 6 March 2015.
+On 2026-12-10 the Laws of Dominica portal (https://dominica.gov.dm/laws-of-dominica, search "constitution") lists
+only Chap. 1:01, its Schedule 1, Act 4 of 2014 and S.R.O. 4 of 2015; none of the Acts to 2026 under acts/ amends
+the Constitution.
+
+121 files: `preamble.md` (the front matter and arrangement of sections), `section-NNN.md` (`section-106a.md` for
+section 106A) and `schedule-01.md` to `schedule-03.md`. Sections 5, 50, 58, 63 and 97 have no file of their own:
+the base text's machine reading set each inside the file before it.
+
+## Versions
+
+| In force | Commit author | Text |
+|---|---|---|
+| 1991-01-01 (placeholder) | Revised Laws of Dominica 1990 | as amended to 1984 (S.I. 1978 No. 1521 (U.K.), Acts 9 of 1983, 21 and 22 of 1984); WIPO Lex's machine reading of the Revised Laws page scans, not checked against the page |
+| 2015-03-06 | Act 4 of 2014 | the Caribbean Court of Justice replaces the Judicial Committee: ss. 16(4), 17(1), 72(5), 104(2) amended, s. 42(4)(a) and s. 106 replaced, s. 106A and two s. 121(1) definitions inserted |
+
+## Act 4 of 2014 (retrieved 2026-12-10)
+
+- Act: https://dominica.gov.dm/laws/2014/Constitution%20of%20Dominica%20(Amendment)%20Act.pdf
+  (sha256 `c11a3a7c834d5090c650e13d6e45fe4dd3145b6e78dadc3378e5973d98a618d2`; its text layer is
+  `acts/constitution-of-dominica-amendment-act-2014/`). The new words are the Act's, slips included: "Dominca" in
+  s. 106(4), "the the" in s. 106A. Each new section's marginal note is its last line. Section 11 (Schedule 2 to the
+  Constitution Order) is not applied: this folder does not hold that Schedule. The arrangement of sections in
+  `preamble.md` is the 1990 one and still reads "106. Appeals to the Judicial Committee."
+- Commencement: the Constitution of Dominica (Amendment) (Commencement) Order 2015, S.R.O. 4 of 2015, gazetted
+  23 February 2015, https://printery.dominica.gov.dm/Gazettes/Details/7834 (the Government Printery's copy is the
+  Order's first page only; sha256 `7fc79118b4de1ad1b94a62fadc541c5f8137522cd9b910de19f8fbe9c0bab4c3`). The day is
+  taken as 6 March 2015, when Dominica acceded to the Court's appellate jurisdiction (Caribbean Court of Justice
+  Annual Report 2014-2015, https://ccj.org/wp-content/uploads/2021/03/2014-2015.pdf).
+- Base: commit f16b904, from https://www.wipo.int/wipolex/en/text/492279; the official copy is the page scan
+  https://dominica.gov.dm/laws/chapters/chap1-01-sch1.pdf.
+
+Rebuild: `python tools/constitution/append.py --check` (see its docstring).
