@@ -25,7 +25,7 @@ the base text's machine reading set each inside the file before it.
   (sha256 `c11a3a7c834d5090c650e13d6e45fe4dd3145b6e78dadc3378e5973d98a618d2`; its text layer is
   `acts/constitution-of-dominica-amendment-act-2014/`). The new words are the Act's, slips included: "Dominca" in
   s. 106(4), "the the" in s. 106A. Each new section's marginal note is its last line. Section 11 (Schedule 2 to the
-  Constitution Order) is not applied: this folder does not hold that Schedule. The arrangement of sections in
+  Constitution Order) is applied in `order-schedule-02/`. The arrangement of sections in
   `preamble.md` is the 1990 one and still reads "106. Appeals to the Judicial Committee."
 - Commencement: the Constitution of Dominica (Amendment) (Commencement) Order 2015, S.R.O. 4 of 2015, gazetted
   23 February 2015, https://printery.dominica.gov.dm/Gazettes/Details/7834 (the Government Printery's copy is the
@@ -34,5 +34,7 @@ the base text's machine reading set each inside the file before it.
   Annual Report 2014-2015, https://ccj.org/wp-content/uploads/2021/03/2014-2015.pdf).
 - Base: commit f16b904, from https://www.wipo.int/wipolex/en/text/492279; the official copy is the page scan
   https://dominica.gov.dm/laws/chapters/chap1-01-sch1.pdf.
+
+Schedule 2 to the Constitution Order 1978 (transitional provisions): `order-schedule-02/` (see its README.md).
 
 Rebuild: `python tools/constitution/append.py --check` (see its docstring).
