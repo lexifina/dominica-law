@@ -8,9 +8,9 @@ On 2026-12-10 the Laws of Dominica portal (https://dominica.gov.dm/laws-of-domin
 only Chap. 1:01, its Schedule 1, Act 4 of 2014 and S.R.O. 4 of 2015; none of the Acts to 2026 under acts/ amends
 the Constitution.
 
-121 files: `preamble.md` (the front matter and arrangement of sections), `section-NNN.md` (`section-106a.md` for
-section 106A) and `schedule-01.md` to `schedule-03.md`. Sections 5, 50, 58, 63 and 97 have no file of their own:
-the base text's machine reading set each inside the file before it.
+126 files: `preamble.md` (the enacting heading and the preamble), `section-NNN.md` (`section-106a.md` for
+section 106A) and `schedule-01.md` to `schedule-03.md`. Each file opens `# Section N`, then the marginal note, then
+the text (one paragraph per line).
 
 ## Versions
 
@@ -19,6 +19,31 @@ the base text's machine reading set each inside the file before it.
 | 1978-11-03 | Commonwealth of Dominica Constitution Order 1978 | the original text (S.I. 1978 No. 1027, Schedule 1) with the corrections of S.I. 1978 No. 1521, Schedule Part I; read from the official scan and checked against it (see below) |
 | 1991-01-01 (placeholder) | Revised Laws of Dominica 1990 | as amended to 1984 (S.I. 1978 No. 1521 (U.K.), Acts 9 of 1983, 21 and 22 of 1984); WIPO Lex's machine reading of the Revised Laws page scans, not checked against the page |
 | 2015-03-06 | Act 4 of 2014 | the Caribbean Court of Justice replaces the Judicial Committee: ss. 16(4), 17(1), 72(5), 104(2) amended, s. 42(4)(a) and s. 106 replaced, s. 106A and two s. 121(1) definitions inserted |
+
+## Current text (rebuilt 2026-12-11)
+
+The 2015 text as first committed was a machine reading of the Revised Laws page scans (words run together, misread
+letters, sections 5, 50, 58, 63 and 97 inside the files before them, the 1990 arrangement of sections and title-page
+notes in `preamble.md`). It is replaced by a text rebuilt from the clean 1978 text, `python tools/constitution/current.py`
+(see its docstring): the 1978 text; "or" in s. 8(9) and "he" in s. 32(4), which the 1978 transcription lost (checked
+on the 1978 scan); Act 22 of 1984 (s. 19(5) proviso and (5A); s. 20(2) and (3) and marginal note) and Act 9 of 1983
+(ss. 98, 99, 100(1) and (2)) in the words of the Revised Laws of Dominica 1990, read from the page scan
+https://dominica.gov.dm/laws/chapters/chap1-01-sch1.pdf (the Acts themselves are not on the Laws of Dominica portal);
+Act 4 of 2014 in the Act's own words. The title-page and footnote matter of the Revised Laws is in `notes.json`.
+
+Check against the official consolidation: the rebuilt text without the 2014 changes was compared word by word with
+an OCR reading of the Revised Laws scan (pages 10 to 111) and with the WIPO Lex reading of the same pages. Every
+difference was resolved: words run together, misreadings where the second reading or the page image shows the text
+as held, running heads, marginal notes, cross-headings and footnotes, and 21 places where the 1990 pages print
+other words than the 1978 Order, none of them under an amendment note. The text keeps the Order's words there
+(checked on the 1978 scan): s. 2(2) life (1990: live), s. 7(2)(a) interests (interest), s. 10(2) not to be (not be),
+s. 13(5) colour (color), s. 17(4)(b) pararaph (paragraph), s. 24(1) "(1)" and in (e) "if he were" (no "(1)"; "it he
+were"), s. 28(2) to hold (to held) and Deputy Speaker (Deputy), s. 32(1)(a) acknowledgment (acknowledgement),
+s. 40(3) subsection (1)(c) ((1)(c)), s. 40(5) manner (matter), s. 42(3)(b) votes validly cast (votes cast),
+s. 46(3) 17(4) (127(4)), s. 62(2) authorize (authorise), s. 76 form (from), s. 82(2) amortization
+(amortisation), s. 94(1)(b) diciplinary (disciplinary), s. 97(1) commencment (commencement), s. 103(3) it considers
+(its considers), s. 121(1) "dollars" means (mean) and to practice (practise), Schedule 3 para. 9(b) affecting him
+(affecting). Marginal note of s. 95: the 1990 pages read "pensions rights".
 
 ## Act 4 of 2014 (retrieved 2026-12-10)
 

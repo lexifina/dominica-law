@@ -1,5 +1,3 @@
-52. Subject to the provisions of this Constitution, the House may Regulation. of
-regulate its own procedure and may in particular make rules for the ~=ure ill
-orderly conduct of its own proceedings.
-PART 3
-Summoning, Prorogation and Dissolution
+# Section 52
+Regulation of procedure in House.
+52. Subject to the provisions of this Constitution, the House may regulate its own procedure and may in particular make rules for the orderly conduct of its own proceedings.
