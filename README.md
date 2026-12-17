@@ -9,7 +9,7 @@ The law of Dominica as a git history: one file per section, one commit per versi
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Dominica's national law, which global-law reads at `dominica/national/acts/`.
 
-**What is in it now:** [`constitution/`](constitution/) holds the Constitution, one file per section, as printed in the Revised Laws of 1990 (amended to 1984); [`acts/`](acts/) the Acts of Parliament as passed and [`subsidiary/`](subsidiary/) the statutory rules and orders as made, from the Government's Laws of Dominica portal, one file per section, being added as they are read (the Children (Care and Adoption) Act 2023, the Domestic Violence Act 2023 and the Bail Act 2020 among them). The first three instruments stay in their own folders at the top. Instruments with no text layer are held back (see [`REPRODUCE.md`](REPRODUCE.md)).
+**What is in it now:** [`constitution/`](constitution/) holds the Constitution, one file per section, as printed in the Revised Laws of 1990 (amended to 1984); [`acts/`](acts/) the Acts of Parliament as passed and [`subsidiary/`](subsidiary/) the statutory rules and orders as made, from the Government's Laws of Dominica portal, one file per section, being added as they are read (the Children (Care and Adoption) Act 2023, the Domestic Violence Act 2023 and the Bail Act 2020 among them). The first three instruments, built before the portal's Acts and rules, are among them: `acts/electronic-evidence-act-2010/`, `acts/electronic-filing-act-2013/` and `subsidiary/citizenship-by-investment-regulations-2013/`. Instruments with no text layer are held back (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 Each instrument has its own folder: `acts/domestic-violence-act-2023/section-003.md` is section 3 of the Domestic Violence Act 2023, and `constitution/section-001.md` the Constitution's first section.
 
@@ -19,9 +19,9 @@ The text is in English, the official language, as the text layer of the Governme
 
 | Question | Command |
 | --- | --- |
-| Every change to the Schedule of the Citizenship by Investment Regulations | `git log -p --word-diff -- citizenship-by-investment-regulations-2013/schedule.md` |
-| Which law wrote each line of the Schedule? | `git blame citizenship-by-investment-regulations-2013/schedule.md` |
-| Every version of the Regulations, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- citizenship-by-investment-regulations-2013 ':!*/README.md'` |
+| Every change to the Schedule of the Citizenship by Investment Regulations | `git log -p --word-diff --follow -- subsidiary/citizenship-by-investment-regulations-2013/schedule.md` |
+| Which law wrote each line of the Schedule? | `git blame subsidiary/citizenship-by-investment-regulations-2013/schedule.md` |
+| Every version of the Regulations, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- subsidiary/citizenship-by-investment-regulations-2013 citizenship-by-investment-regulations-2013 ':!*/README.md'` |
 | The Schedule as in force on 1 January 2020 | `python tools/on.py 2020-01-01 citizenship-by-investment-regulations-2013 schedule` |
 
 **Outside git**, we also host this record publicly, for free:
@@ -38,7 +38,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add dominica/national/acts
-python3 tools/law.py show 2026-01-01 dominica/national/acts/citizenship-by-investment-regulations-2013/schedule.md
+python3 tools/law.py show 2026-01-01 dominica/national/acts/subsidiary/citizenship-by-investment-regulations-2013/schedule.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
