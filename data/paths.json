@@ -2,6 +2,16 @@
 "layout": "law folders inside their kind folder",
 "since": "2026-12-17",
 "note": "Law folders that sat at the top of the repository until 2026-12-17 moved into their kind folder then; paths maps each old top-level folder (the act id) to its folder now. Every other folder kept its path.",
+"place": [
+[
+".+-(?:regulations?|rules|orders?|notice|bye-laws?|by-laws?|proclamation)(?:-no-\\d+)?(?:-(1[6-9]\\d\\d|20[0-2]\\d))?",
+"subsidiary/\\g<0>"
+],
+[
+".+-act(?:-(1[6-9]\\d\\d|20[0-2]\\d))?(?:-(1[6-9]\\d\\d|20[0-2]\\d))?",
+"acts/\\g<0>"
+]
+],
 "paths": {
 "citizenship-by-investment-regulations-2013": "subsidiary/citizenship-by-investment-regulations-2013",
 "electronic-evidence-act-2010": "acts/electronic-evidence-act-2010",
